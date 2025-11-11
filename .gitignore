@@ -1,0 +1,21 @@
+# Thư mục cache (RẤT QUAN TRỌNG)
+preprocessed_v_hybrid_ai/
+preprocessed_v_hybrid_ai_v4/
+preprocessed_v_hybrid_ai_final/
+preprocessed_v_hybrid_ai_base/
+preprocessed_v_hybrid_ai_aug/
+
+# Các file model (RẤT QUAN TRỌNG)
+*.pth
+best_model_hybrid_ai.pth
+
+# Thư mục dữ liệu (KHÔNG NÊN ĐẨY DỮ LIỆU LÊN GITHUB)
+Train/
+Test/
+
+# Thư mục hệ thống
+__pycache__/
+.vscode/
+
+# File kết quả
+Submission_3D.csv
